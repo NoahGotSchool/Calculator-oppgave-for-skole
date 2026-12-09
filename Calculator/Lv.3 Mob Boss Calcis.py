@@ -1,16 +1,16 @@
-cal = str(input("Skall vi komme i gang å regne :) ja/nei"))
-hist = []
+cal = str(input("Skall vi komme i gang å regne :) ja/nei ")) #variabel for å kjøre programet.
+historie = []
 useold = "nei"
 
 while cal == "ja":
-    if useold == "nei":
-        x = float(input("Gi meg et tall"))
+    if useold == "ja":
+        x = historie[-1]
     else:
-        x = hist(1)
-    o = str(input("Ka vil du gjør +,-,*,/,**,%"))
-    y = float(input("Gi meg et til tall"))
+        x = float(input("Gi meg et tall "))
+    o = str(input("Ka vil du gjør +,-,*,/,**,% "))
+    y = float(input("Gi meg et til tall "))
     svar = 0
-    
+       
     if o == "+":
         print(x,o,y,"=",x+y)
         svar = x+y
@@ -26,13 +26,17 @@ while cal == "ja":
     elif o == "%":
         print(x,o,y,"=",x/y*100,"%")
         svar = x/y*100 
-    else:
+    elif o == "**":
         print(x,o,y,"=",x**y)
         svar = x**y
-    hist.append(svar)
-    print(hist)
+    else:
+        print("nåkka er feil prøv på nytt")
+    historie.append(svar)
+    print(historie)
     
-    cal = str(input("Klar for en til :) ja/nei"))
+    cal = str(input("Klar for en til :) ja/nei "))
+    if cal == "ja":
+        useold = str(input("Vil du bruke forige svar? ja/nei "))
 
 print("...")
 print(":(")
