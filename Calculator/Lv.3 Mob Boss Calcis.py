@@ -6,7 +6,7 @@ while cal == "ja":
     if useold == "ja":
         x = historie[-1]
     else:
-        x = float(input("Gi meg et tall "))
+        x = float(input("Gi meg et tall ")) # x er tall 1 y er tall 2 o er opperasjon
     o = str(input("Ka vil du gjør +,-,*,/,**,% "))
     y = float(input("Gi meg et til tall "))
     svar = 0
@@ -30,7 +30,7 @@ while cal == "ja":
         print(x,o,y,"=",x**y)
         svar = x**y
     else:
-        print("nåkka er feil prøv på nytt")
+        print("nåkka er feil prøv på nytt") #om du skriver nokka feil
     historie.append(svar)
     print(historie)
     
@@ -39,7 +39,7 @@ while cal == "ja":
         useold = str(input("Vil du bruke forige svar? ja/nei "))
 
 print("...")
-print(":(")
+print(":(") #den er trist da du avsluter
 
 
 
